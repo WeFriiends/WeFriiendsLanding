@@ -534,7 +534,7 @@ h3 .button-donate {
 
 
   .team-member-card .team-text {
-    text-align: justify !important;
+    text-align: start !important;
   }
 }
 

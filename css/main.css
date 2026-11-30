@@ -387,9 +387,11 @@
     align-self: auto;
   }
 
-  .how-use__item--active {
+  .how-use__item {
     width: 100%;
     max-width: 100%;
+    height: auto;
+    min-height: 170px;
   }
 
   /* ready to start block 575 */
