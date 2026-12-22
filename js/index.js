@@ -2,13 +2,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const nav = document.getElementById("myNav");
   const openBtn = document.getElementById("openMenuBtn");
   const closeBtn = document.getElementById("closeMenuBtn");
+  const body = document.body;
 
   openBtn.addEventListener("click", () => {
     nav.style.height = "100%";
+    body.classList.add("menu-open");
   });
 
   closeBtn.addEventListener("click", () => {
     nav.style.height = "0%";
+    body.classList.remove("menu-open");
   });
 });
 

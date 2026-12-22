@@ -256,6 +256,10 @@ a {
 @media screen and (max-width: 991px) {
   /* header */
 
+  .menu-open {
+  overflow: hidden;
+  }
+
   .section-title {
     font-size: 28px;
   }
@@ -265,7 +269,7 @@ a {
     width: 100%;
     padding: 0px 24px;
     position: fixed;
-    z-index: 1;
+    z-index: 1000;
     top: 0;
     left: 0;
     background: white;
